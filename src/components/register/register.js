@@ -29,7 +29,7 @@ const [showConfirmPassword, setShowConfirmPassword] = useState(false)
     const register = () => {
         const { name, email, password, ConfirmPassword } = user
         if( name && email && password && (password === ConfirmPassword)){
-            axios.post("http://localhost:9002/register", user)
+            axios.post("https://login-and-register-backend-2qh6.onrender.com/register", user)
             .then( res => {
                 alert(res.data.message)
                 history.push("/login")

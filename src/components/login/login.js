@@ -22,7 +22,7 @@ const [showPassword, setShowPassword] = useState(false)
     }
 
     const login = () => {
-        axios.post("http://localhost:9002/login", user)
+        axios.post("https://login-and-register-backend-2qh6.onrender.com/login", user)
   .then(res => {
     alert(res.data.message);
     setLoginUser(res.data.user);   
