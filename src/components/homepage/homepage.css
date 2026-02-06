@@ -1,0 +1,54 @@
+.homepage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center;
+    width: 50vw;
+    height: 50vh;
+    border-radius: 20px;
+    box-shadow: 0 0 15px 5px grey;
+    background: #e5e6dc;
+    position: relative
+}
+
+ .homepage > .button {
+  background: linear-gradient(135deg, #1877f2, #42a5f5);
+  border: none;
+  color: #fff;
+  font-size: 1.25rem;
+  padding: 0.6rem 1.2rem;
+  margin: 0.5rem 0;
+  border-radius: 10px;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(24, 119, 242, 0.35);
+}
+
+/* Hover effect */
+.button:hover {
+  background: linear-gradient(135deg, #0d47a1, #1976d2);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(13, 71, 161, 0.5);
+}
+
+/* Click effect */
+.button:active {
+  transform: translateY(0);
+  box-shadow: 0 5px 10px rgba(13, 71, 161, 0.4);
+}
+
+/* Optional: disabled state */
+.button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.username {
+  background: linear-gradient(45deg, #ff1744, #ff5252);
+  -webkit-background-clip: text;
+  background-clip: text; /* Added for compatibility */
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+}
